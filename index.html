@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f6">
+  <title>For My Azhagiye ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span></div>
+  <main id="app" class="app-shell">
+    <section class="screen active welcome-screen" data-screen="welcome">
+      <div class="eyebrow">A little universe made just for you</div>
+      <div class="hero-heart">♡</div>
+      <h1>Happy Birthday,<br><em>en Azhagiye!</em></h1>
+      <p class="lead">To the prettiest part of my days — may your year be as lovely, warm and wonderful as the love you bring into my life.</p>
+      <p class="soft-line">I made you a little something. Ready, chellam?</p>
+      <button class="primary-btn" data-next>Next <span>♡</span></button>
+    </section>
+
+    <section class="screen pin-screen" data-screen="pin">
+      <div class="eyebrow">A tiny security check</div><div class="mini-icon">🔐</div>
+      <h2>Only my birthday girl gets in</h2>
+      <p class="lead">Enter the secret PIN to unlock your memories.</p>
+      <div class="pin-hint">Hint: DDMM of your birthday</div>
+      <form id="pin-form">
+        <input id="pin-input" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="••••" aria-label="4 digit PIN">
+        <p id="pin-error" class="error" aria-live="polite"></p>
+        <button class="primary-btn" type="submit">Unlock <span>♡</span></button>
+      </form>
+    </section>
+
+    <section class="screen prank-screen" data-screen="prank">
+      <div class="eyebrow">Congratulations on getting this far</div>
+      <h2>There is absolutely<br><em>nothing here.</em></h2>
+      <p class="lead">No memories. No surprises. No romantic content whatsoever.</p>
+      <p class="prank-copy">Thanks for accessing this highly important website. Your time and confusion are deeply appreciated. 😂</p>
+      <div class="heart-field" aria-hidden="true">♡　♥　♡　♥　♡　♡　♥　♡</div>
+      <p class="tiny-hint">Well… maybe there is one tiny thing.</p>
+      <button class="hidden-heart" id="secret-heart" aria-label="Find the secret heart to continue">♥</button>
+    </section>
+
+    <section class="screen ready-screen" data-screen="ready">
+      <div class="hero-heart">♡</div><div class="eyebrow">The real surprise starts now</div>
+      <h2>Get ready to witness<br><em>our memories</em></h2>
+      <p class="lead">A little journey through the firsts, the chaos, the laughter and all the fun stuff waiting ahead.</p>
+      <p class="soft-line">Some memories are cute. Some are embarrassing. All of them are ours.</p>
+      <button class="primary-btn" data-next>Let's go <span>♡</span></button>
+    </section>
+    <div id="chapter-host"></div>
+    <section class="screen finale-screen" data-screen="finale">
+      <div class="hero-heart">♡</div><div class="eyebrow">One last thing, my love</div>
+      <h1>Wishing you the<br><em>happiest birthday,</em><br>en Azhagiye!</h1>
+      <p class="final-message">Nee edhukum bayapadama, ellathukkum romba yosikama iru. Vara appo paathukalaam — enna aagidum? Enna aanalum, naan eppavum un kooda iruppen, Andalll aaa…</p>
+      <p class="final-message">I hope this year brings you the happiness you deserve, the courage to chase everything you dream of, and countless reasons to smile. You are loved more than these pages could ever show.</p>
+      <div class="signature">Love you lots ❣️<br>Umma 😘</div>
+      <button class="secondary-btn" id="replay">Relive our memories ↺</button>
+    </section>
+  </main>
+
+  <div class="modal" id="memory-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <img id="modal-image" src="" alt="Memory photo">
+      <div class="modal-copy"><div class="eyebrow">A memory with you</div><h3 id="modal-title"></h3><p id="modal-caption"></p></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body></html>
